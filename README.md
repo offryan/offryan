@@ -15,39 +15,39 @@
 <h3 align="center">𝘉𝘢𝘤𝘬-𝘌𝘯𝘥 𝘋𝘦𝘷𝘦𝘭𝘰𝘱𝘮𝘦𝘯𝘵:</h3>
 
 <p align="center">
-  <a href="https://learn.microsoft.com/dotnet/csharp/" title="C#"><img src="https://go-skill-icons.vercel.app/api/icons?i=cs&theme=dark" width="48" alt="C#" title="C#" /></a>
-  <a href="https://dotnet.microsoft.com" title=".NET"><img src="https://go-skill-icons.vercel.app/api/icons?i=dotnet&theme=dark" width="48" alt=".NET" title=".NET" /></a>
-  <a href="https://www.python.org" title="Python"><img src="https://go-skill-icons.vercel.app/api/icons?i=py&theme=dark" width="48" alt="Python" title="Python" /></a>
-  <a href="https://fastapi.tiangolo.com" title="FastAPI"><img src="https://go-skill-icons.vercel.app/api/icons?i=fastapi&theme=dark" width="48" alt="FastAPI" title="FastAPI" /></a>
-  <a href="https://flask.palletsprojects.com" title="Flask"><img src="https://go-skill-icons.vercel.app/api/icons?i=flask&theme=dark" width="48" alt="Flask" title="Flask" /></a>
+  <a href="https://learn.microsoft.com/dotnet/csharp/" title="C#"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="48" alt="C#" title="C#" /></a>
+  <a href="https://dotnet.microsoft.com" title=".NET"><img src="https://skillicons.dev/icons?i=dotnet&theme=dark" width="48" alt=".NET" title=".NET" /></a>
+  <a href="https://www.python.org" title="Python"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" alt="Python" title="Python" /></a>
+  <a href="https://fastapi.tiangolo.com" title="FastAPI"><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="48" alt="FastAPI" title="FastAPI" /></a>
+  <a href="https://flask.palletsprojects.com" title="Flask"><img src="https://skillicons.dev/icons?i=flask&theme=dark" width="48" alt="Flask" title="Flask" /></a>
   <br>
-  <a href="https://nodejs.org" title="Node.js"><img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs&theme=dark" width="48" alt="Node.js" title="Node.js" /></a>
-  <a href="https://expressjs.com" title="Express"><img src="https://go-skill-icons.vercel.app/api/icons?i=expressjs&theme=dark" width="48" alt="Express" title="Express" /></a>
-  <a href="https://www.java.com" title="Java"><img src="https://go-skill-icons.vercel.app/api/icons?i=java&theme=dark" width="48" alt="Java" title="Java" /></a>
+  <a href="https://nodejs.org" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" alt="Node.js" title="Node.js" /></a>
+  <a href="https://expressjs.com" title="Express"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="48" alt="Express" title="Express" /></a>
+  <a href="https://www.java.com" title="Java"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="48" alt="Java" title="Java" /></a>
 </p>
 
 <h3 align="center">𝘍𝘳𝘰𝘯𝘵-𝘌𝘯𝘥 𝘋𝘦𝘷𝘦𝘭𝘰𝘱𝘮𝘦𝘯𝘵:</h3>
 
 <p align="center">
-  <a href="https://developer.mozilla.org/docs/Web/HTML" title="HTML5"><img src="https://go-skill-icons.vercel.app/api/icons?i=html&theme=dark" width="48" alt="HTML5" title="HTML5" /></a>
-  <a href="https://developer.mozilla.org/docs/Web/CSS" title="CSS3"><img src="https://go-skill-icons.vercel.app/api/icons?i=css&theme=dark" width="48" alt="CSS3" title="CSS3" /></a>
-  <a href="https://sass-lang.com" title="Sass"><img src="https://go-skill-icons.vercel.app/api/icons?i=sass&theme=dark" width="48" alt="Sass" title="Sass" /></a>
-  <a href="https://developer.mozilla.org/docs/Web/JavaScript" title="JavaScript"><img src="https://go-skill-icons.vercel.app/api/icons?i=js&theme=dark" width="48" alt="JavaScript" title="JavaScript" /></a>
-  <a href="https://www.typescriptlang.org" title="TypeScript"><img src="https://go-skill-icons.vercel.app/api/icons?i=ts&theme=dark" width="48" alt="TypeScript" title="TypeScript" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/HTML" title="HTML5"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" alt="HTML5" title="HTML5" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/CSS" title="CSS3"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" alt="CSS3" title="CSS3" /></a>
+  <a href="https://sass-lang.com" title="Sass"><img src="https://skillicons.dev/icons?i=sass&theme=dark" width="48" alt="Sass" title="Sass" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" alt="JavaScript" title="JavaScript" /></a>
+  <a href="https://www.typescriptlang.org" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" alt="TypeScript" title="TypeScript" /></a>
   <br>
-  <a href="https://react.dev" title="React"><img src="https://go-skill-icons.vercel.app/api/icons?i=react&theme=dark" width="48" alt="React" title="React" /></a>
-  <a href="https://vite.dev" title="Vite"><img src="https://go-skill-icons.vercel.app/api/icons?i=vite&theme=dark" width="48" alt="Vite" title="Vite" /></a>
-  <a href="https://tailwindcss.com" title="Tailwind CSS"><img src="https://go-skill-icons.vercel.app/api/icons?i=tailwindcss&theme=dark" width="48" alt="Tailwind CSS" title="Tailwind CSS" /></a>
-  <a href="https://getbootstrap.com" title="Bootstrap"><img src="https://go-skill-icons.vercel.app/api/icons?i=bootstrap&theme=dark" width="48" alt="Bootstrap" title="Bootstrap" /></a>
-  <a href="https://jquery.com" title="jQuery"><img src="https://go-skill-icons.vercel.app/api/icons?i=jquery&theme=dark" width="48" alt="jQuery" title="jQuery" /></a>
+  <a href="https://react.dev" title="React"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" alt="React" title="React" /></a>
+  <a href="https://vite.dev" title="Vite"><img src="https://skillicons.dev/icons?i=vite&theme=dark" width="48" alt="Vite" title="Vite" /></a>
+  <a href="https://tailwindcss.com" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" alt="Tailwind CSS" title="Tailwind CSS" /></a>
+  <a href="https://getbootstrap.com" title="Bootstrap"><img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="48" alt="Bootstrap" title="Bootstrap" /></a>
+  <a href="https://jquery.com" title="jQuery"><img src="https://skillicons.dev/icons?i=jquery&theme=dark" width="48" alt="jQuery" title="jQuery" /></a>
 </p>
 
 <h3 align="center">𝘈𝘐 & 𝘋𝘢𝘵𝘢:</h3>
 
 <p align="center">
-  <a href="https://claude.ai" title="Claude"><img src="https://go-skill-icons.vercel.app/api/icons?i=claude&theme=dark" width="48" alt="Claude" title="Claude" /></a>
-  <a href="https://gemini.google.com" title="Gemini"><img src="https://go-skill-icons.vercel.app/api/icons?i=gemini&theme=dark" width="48" alt="Gemini" title="Gemini" /></a>
-  <a href="https://www.microsoft.com/power-platform/products/power-bi" title="Power BI"><img src="https://go-skill-icons.vercel.app/api/icons?i=pbi&theme=dark" width="48" alt="Power BI" title="Power BI" /></a>
+  <a href="https://claude.ai" title="Claude"><img src="https://cdn.simpleicons.org/claude/D97757" width="48" alt="Claude" title="Claude" /></a>
+  <a href="https://gemini.google.com" title="Gemini"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="48" alt="Gemini" title="Gemini" /></a>
+  <a href="https://www.microsoft.com/power-platform/products/power-bi" title="Power BI"><img src="assets/powerbi.svg" width="48" alt="Power BI" title="Power BI" /></a>
   <br clear="right">
 </p>
 
