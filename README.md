@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&pause=1000&color=00BFBF&center=true&vCenter=true&width=520&height=40&lines=Dev+full-stack+.NET;Automatizo+tarefa+chata+com+IA;Aprendendo+game+dev;Dispon%C3%ADvel+para+FrontEnd%2C+BackEnd+e+Mobile" alt="Dev full-stack .NET · Automatizo tarefa chata com IA · Aprendendo game dev · Disponível para FrontEnd, BackEnd e Mobile" /></a>
   <br>
-  Ciência da Computação · Tecnólogo em Desenvolvimento Mobile · Técnico em Tecnologia da Informação
+  Graduação: Ciência da Computação · Tecnólogo: Desenvolvimento Mobile · Técnico: Tecnologia da Informação
 </p>
 
 <div align = "left">
